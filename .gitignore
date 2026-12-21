@@ -1,0 +1,19 @@
+# Local environments and tooling
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Build and packaging output
+*.egg-info/
+build/
+dist/
+
+# Operating-system files
+.DS_Store
+
+# Local solution workspace; this belongs in the solutions repository, not the app repo.
+algorithmicProblems/
+
+# Planning notes are kept locally during development.
+plan.md
